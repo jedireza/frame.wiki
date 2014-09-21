@@ -11,3 +11,6 @@ When you post a `username` and `password` to `/login` successfully, you'll get a
 
 Now you can use your `username` and the `key` property from the response to authenticate future requests. By default Frame uses basic auth.
 
+Using Postman, I choose the basic auth tab and enter my `username` in the username field and the `key` in the password field, then click the `Refresh headers` button to save that header. Now future requests will use basic authentication.
+
+[[images/how-to-login.png]]
