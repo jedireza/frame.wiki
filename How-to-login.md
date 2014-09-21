@@ -1,4 +1,4 @@
-When you post a `username` and `password` to `/login` successfully, you'll get a response like this:
+When you POST a `username` and `password` to `/login` successfully, you'll get a response like this:
 
 ```json
 {
