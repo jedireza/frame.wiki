@@ -9,4 +9,5 @@ When you post a `username` and `password` to `/login` successfully, you'll get a
 }
 ```
 
-Now you can use your `username` and that `key` property to authenticate requests using basic auth.
+Now you can use your `username` and the `key` property from the response to authenticate future requests. By default Frame uses basic auth.
+
