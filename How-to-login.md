@@ -16,3 +16,7 @@ _For more details on how basic authentication works see [this wikipedia page](ht
 Using Postman, I choose the "Basic Auth" tab and enter my `username` in the username field and the `key` in the password field, then click the `Refresh headers` button to save that header. Now future requests will use basic authentication.
 
 [[images/how-to-login.png]]
+
+### Use the Force
+
+I hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
