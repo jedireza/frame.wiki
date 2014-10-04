@@ -1,4 +1,4 @@
-You're able to compose hapi servers via a manifest. To help demonstrate this the manifest Frame comes with composes a web server and api server. [Checkout the docs](http://hapijs.com/api#packcomposemanifest-options-callback) to learn more.
+You're able to compose hapi servers via a manifest. To help demonstrate this, the manifest Frame comes with composes a web server and api server. [Checkout the docs](http://hapijs.com/api#packcomposemanifest-options-callback) to learn more.
 
 ### One server works too
 
