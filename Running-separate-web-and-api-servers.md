@@ -2,7 +2,7 @@ You're able to compose hapi servers via a manifest. To help demonstrate this, th
 
 ### One server works too
 
-You don't have to ship your app with separate web and api servers. You could change the manifest and have your api and web plugins in one server. Heroku for example doesn't let you bind to more than one port for each app
+You don't have to ship your app with separate web and api servers. You could change the manifest and have your api and web plugins in one server. Heroku for example doesn't let you bind to more than one port for each app, so in that case it might be good to have only one server.
 
 ### Two servers requires some thought
 
