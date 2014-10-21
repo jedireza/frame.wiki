@@ -1,15 +1,28 @@
-When you POST a `username` and `password` to `/login` successfully, you'll get a response like this:
+When you POST a `username` and `password` to `/api/login` successfully, you'll get a response like this:
 
 ```json
 {
-  "_id": "541f0d498f4c24020045d2b1",
-  "username": "root",
-  "key": "b6646029-9ebd-45b0-b960-9c858347243a",
-  "time": "2014-09-21T17:39:21.344Z"
+	"user": {
+		"_id": "541e4391994e101f007242f5",
+		"username": "root",
+		"email": "jedireza@gmail.com",
+		"roles": {
+			"admin": {
+				"id": "541e4391994e101f007242f4",
+				"name": "Root Admin"
+			}
+		}
+	},
+	"session": {
+		"username": "root",
+		"key": "12251f61-0a27-430e-9290-e361689afa8b",
+		"time": "2014-10-21T07:27:51.326Z",
+		"_id": "54460af730186a02009ca05e"
+	}
 }
 ```
 
-Now you can use your `username` and the `key` property from the response to authenticate future requests. By default Frame uses basic authentication.
+Now you can use your `username` and the `key` property (under `session`) from the response to authenticate future requests. By default Frame uses basic authentication.
 
 _For more details on how basic authentication works see [this wikipedia page](http://en.wikipedia.org/wiki/Basic_access_authentication)._
 
