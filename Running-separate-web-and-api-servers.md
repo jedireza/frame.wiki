@@ -1,12 +1,8 @@
-You're able to compose hapi servers via a manifest. To help demonstrate this, the manifest Frame comes with composes a web server and api server. [Checkout the hapi docs](http://hapijs.com/api#packcomposemanifest-options-callback) to get a full understanding.
+You're able to compose hapi servers via a manifest. By default we only create one server. [Checkout the hapi docs](http://hapijs.com/api#packcomposemanifest-options-callback) to get all the details.
 
-### One server works too
+### Two servers requires a little more thought
 
-You don't have to ship your app with separate web and api servers. You could change the manifest and have your api and web plugins in one server. Heroku for example doesn't let you bind to more than one port for each app, so in that case it might be good to have only one server.
-
-### Two servers requires some thought
-
-If your web and api servers are hosted on different domains (or ports) you'll need to setup [CORS](http://www.w3.org/TR/cors/). Don't worry hapi supports CORS via some [server options](http://hapijs.com/api#server-options).
+If your web and api servers are hosted on different domains (or ports) you'll need to setup [CORS](http://www.w3.org/TR/cors/) if you want your web app to communicate with the api. Don't worry hapi supports CORS via some [server options](http://hapijs.com/api#server-options).
 
 ### Deeper into the rabbit hole
 
