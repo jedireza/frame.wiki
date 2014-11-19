@@ -18,11 +18,12 @@ When you POST a `username` and `password` to `/api/login` successfully, you'll g
 		"key": "12251f61-0a27-430e-9290-e361689afa8b",
 		"time": "2014-10-21T07:27:51.326Z",
 		"_id": "54460af730186a02009ca05e"
-	}
+	},
+        "authHeader": "Basic cm9vdDo2NGY2Y2YzYi1iYzkxLTQyYWYtOTU3My1lYzFhZTA0YTkxM2I="
 }
 ```
 
-Now you can use your `username` and the `key` property (under `session`) from the response to authenticate future requests. By default Frame uses basic authentication.
+By default Frame uses basic authentication. As a convenience, we include an `authHeader` property. You can use this value to create an `Authorization` header for future requests. The `user.username` and the `session.key` properties make up the `username` and `password` parts of the basic authentication credentials.
 
 _For more details on how basic authentication works see [this wikipedia page](http://en.wikipedia.org/wiki/Basic_access_authentication)._
 
