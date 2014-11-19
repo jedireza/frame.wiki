@@ -27,7 +27,7 @@ By default Frame uses basic authentication. As a convenience, we include an `aut
 
 _For more details on how basic authentication works see [this wikipedia page](http://en.wikipedia.org/wiki/Basic_access_authentication)._
 
-Using Postman, I choose the "Basic Auth" tab and enter my `username` in the username field and the `key` in the password field, then click the `Refresh headers` button to save that header. Now future requests will use basic authentication.
+Using Postman, I choose the "Basic Auth" tab and enter my `user.username` in the username field and the `session.key` in the password field, then click the `Refresh headers` button to save that header. Now future requests will use basic authentication.
 
 [[images/how-to-login.png]]
 
