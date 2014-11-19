@@ -19,7 +19,7 @@ When you POST a `username` and `password` to `/api/login` successfully, you'll g
 		"time": "2014-10-21T07:27:51.326Z",
 		"_id": "54460af730186a02009ca05e"
 	},
-        "authHeader": "Basic cm9vdDo2NGY2Y2YzYi1iYzkxLTQyYWYtOTU3My1lYzFhZTA0YTkxM2I="
+	"authHeader": "Basic cm9vdDo2NGY2Y2YzYi1iYzkxLTQyYWYtOTU3My1lYzFhZTA0YTkxM2I="
 }
 ```
 
