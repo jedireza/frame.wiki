@@ -10,8 +10,6 @@ Obviously this could happen if your credentials are wrong, so be sure to double 
 
 Try using `tls: true` instead of `ssl: true` in your email config.
 
-Special thanks to @quangmydn for sharing this.
-
 ### Potential Cause #2
 
 Another reason this could happen is because you have 2-factor/2-step authorization setup. In this case you need to create an app specific password.
