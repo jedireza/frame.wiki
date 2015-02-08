@@ -17,6 +17,14 @@ Another reason this could happen is because you have 2-factor/2-step authorizati
  - Generate a app specific password here for email here: https://security.google.com/settings/security/apppasswords
  - Use this password in your `./config.js` (remember to include the spaces between each 4 char set)
 
+### Potential Cause #3
+
+There is another setting called "Access for less secure apps" which you can toggle. __We don't recommend this__ since you're entering your Gmail password into a config file.
+
+ - Go to https://myaccount.google.com/
+ - Find the "Access for less secure apps"
+ - Set to `Allowed` instead of `Blocked`.
+
 ### Use the Force
 
 I hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
