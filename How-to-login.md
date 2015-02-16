@@ -23,11 +23,11 @@ When you POST a `username` and `password` to `/api/login` successfully, you'll g
 }
 ```
 
-By default Frame uses basic authentication. As a convenience, we include an `authHeader` property. You can use this value to create an `Authorization` header for future requests. The `user.username` and the `session.key` properties make up the `username` and `password` parts of the basic authentication credentials.
+By default Frame uses basic authentication. As a convenience, we include an `authHeader` property. You can use this value to create an `Authorization` header for future requests. The `session._id` and the `session.key` properties make up the `username` and `password` parts of the basic authentication credentials.
 
 _For more details on how basic authentication works see [this wikipedia page](http://en.wikipedia.org/wiki/Basic_access_authentication)._
 
-Using Postman, I choose the "Basic Auth" tab and enter my `user.username` in the username field and the `session.key` in the password field, then click the `Refresh headers` button to save that header. Now future requests will use basic authentication.
+Using Postman, I choose the "Basic Auth" tab and enter my `session._id` in the username field and the `session.key` in the password field, then click the `Refresh headers` button to save that header. Now future requests will use basic authentication.
 
 [[images/how-to-login.png]]
 
