@@ -45,10 +45,12 @@ _One occurrence. Version numbers may be different._
 +  var bcrypt = require('bcryptjs');
 ```
 
- - `models/session.js`
- - `models/user.js`
- - `plugins/api/login.js`
- - `test/plugins/api/login.js`
+ - `server/api/login.js`
+ - `server/models/session.js`
+ - `server/models/user.js`
+ - `test/server/api/login.js`
+ - `test/server/models/session.js`
+ - `test/server/models/user.js`
 
 See that wasn't so hard. And now you know all this great stuff about `bcrypt`. :metal:
 
