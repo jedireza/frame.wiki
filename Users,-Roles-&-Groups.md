@@ -2,31 +2,40 @@ The goal of this page is to explain the connection between users, roles and grou
 
 ### Users
 
-The User model was designed to facilitate the login system no matter what role is being played. After a user is authenticated you have access to the roles that user can play. User instances have the following methods:
+The User model was designed to facilitate the login system no matter what kinda “roles” they may have in your system. The `User` model has some important fields to be aware of:
 
-The User model has a `isActive` field which the login API uses to validate credentials. It can be used as a simple way to prevent a user from logging in. It's not recommended to make it represent anything more than that.
+- `User.roles` all the “roles” a user has. See [below](#roles)
+- `User.isActive` gives your users the ability to “freeze” their account
 
-### Roles (Accounts, Admins & _Custom_)
+### <a name=“roles”></a>Roles (Accounts, Admins & _Custom_)
 
-There are certainly some ideas/projects that could be wildly successful and never use the Admin role in Frame. You're not required to make use of it. However, once a system has users, we usually need a way to manage and support them.
+There are certainly some ideas/projects that could be very successful and never use the Admin role in `frame`. You’re not required to make use of it. But generally speaking, once a system has users there arises the need to “categorize” them in some way: like those with the most privileges (root) and those with least privileges (Account).
 
-There are some important differences between what Account and Admin roles were designed for. Think of Accounts as the "customers" of a system and think of Admins as the "owners" and/or "employees". Take a support ticket feature for example. Accounts would be the users that created support tickets, while Admins would be the users who could see all tickets, be assigned to them, reply to them and see reports about them.
+There are some important differences between what Account and Admin roles were designed for. Think of Accounts as the “customers” of a system and think of Admins as the “owners” and/or “employees”. Take a support ticket feature for example (like ZenDesk, or GetSatisfaction). Accounts create the tickets, while Admins view all “open” tickets, and reply to the customer directly.
 
-__Why are roles separate from Users?__ For sanity really. Did you realize that both Admins and Accounts are indeed Users? Both of them need to login, both of them can forget their passwords and have them reset. Storing user information on both the Account and Admin schemas would complicate the login logic, forcing us to overly abstract it or even duplicate it by creating two separate login screens.
+__So everyone's a `User`?__ Yep, in `frame` everyone is a "user"––even Admins, and Accounts (or whatever classes of Admin that you define: AdminGroups). Why? Every user regardless of their privilege level will need to login, and recover their password, and a plethora of shared login logic.
 
-A common feature to add is the ability to validate Account email addresses by sending an email to the person who registered and having them click a link. This feature would only necessary for Accounts, as Admins wouldn't need this functionality since they can't register. So putting the "validation" logic on the Account makes the most sense and keeps the functionality contained for what it's used for. Keep this in mind when you extend your system.
+![Kinds of users](http://imgur.com/mJrbqmi)
 
-__Can I have more than two roles?__ Yes.
+Some things to note:
+1. The root user will be created when you first setup `frame`. This particular user has The Most Privileges. Sub-note: the root user will likely never have an Account role. It just has the Admin role––that's it...
+2. ...but anyone, like an employee of the company, can be granted Admin privileges. Think of your sales agent who needs certain metrics from the service, and needs some limited privileges to access that data. When you grant them privileges they'll have the roles: Admin and Account in their user object.
+3. This leaves the last role: Account. This is easy. Anyone who signs up has the Account role. Again, you should view this role as the "customer-y" type of role. This role has the least privileges.
+4. This graphic doesn't describe `frame`'s AdminGroups. Be patient. 
+
+__Can users have more than one role?__ Yep!
 
 #### Thinking About Registration
 
-The registration feature that comes with Frame won't work for our `Admin` role. As it shouldn't. Each role should be unique enough that they deserve a unique creation flow. Remember that Admins can't register. And that makes sense, we create other Admins in the backend.
+The registration feature that comes with `frame` won’t work for our `Admin` role. As it shouldn’t. Each role should be unique enough that they deserve a unique creation flow. Remember that Admins can’t register. And that makes sense, we create other Admins in the backend.
 
-#### Roles -vs- Groups
+#### <a name="admin-groups"></a>Wait... AdminGroups?
 
-Roles should be unique enough to deserve their own model. For example, if I'm a company, I could use my Admin schema to represent my employees. Then, I could add fields to my Admin schema for things like hourly rate, home address and benefits (other roles wouldn't have that type of data). Then I could use AdminGroups like departments (ex: Sales, Support, Manager). Now I can create permissions tied to AdminGroups and change the user experience based on that. Simply adding and removing a user's group memberships automatically changes their access permissions. Pretty sweet!
+Out-of-the-box `frame` has one AdminGroup: root.
 
-__Can I use groups with Accounts?__ Sure. Your project might benefit by extending Accounts with an AccountGroup model. For example, if I built a message board or wiki and I wanted some Accounts to moderate other Accounts or change site content... groups would be the perfect solution. It would be a huge overkill to create a new roll (and schema) for a Moderator, which is like an Account in every way, only differing by a permission.
+You will likely want to create different kinds of groups in addition to the all-powerful root AdminGroup, e.g., sales, dev-ops, customer-support, etc.
+
+__Can I use groups with Accounts?__ Sure. Your project might benefit by extending Accounts with an AccountGroup model. For example, if I built a message board or wiki and I wanted some Accounts to moderate other Accounts or change site content... groups would be the perfect solution. It would be a huge overkill to create a new role (and schema) for a Moderator, which is like an Account in every way, only differing by a permission.
 
 ### Use the Force
 
