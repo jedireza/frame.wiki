@@ -35,7 +35,7 @@ else {
 }
 ```
 
-Example: Let's say we have an Admin Group called `Support` and we let everyone in that group delete notes. If we have an Admin that we want to be in that group, but we don't want them to delete notes, all we need to do is define the 'DELETE_NOTES' permission for them and set it to `false`. Or we can grant permission to specific Admins without needing to add them to an entire group.
+Example: Let's say we have an Admin Group called `Support` and we let everyone in that group delete notes. If we have an Admin that we want to be in that group, but we don't want them to delete notes, all we need to do is define the 'DELETE_NOTES' permission for that individual Admin and set it to `false`. Or we can grant permission to specific Admins without needing to add them to an entire group.
 
 ### Related Reading
 
