@@ -15,7 +15,7 @@ There are some important differences between what Account and Admin roles were d
 
 __So everyone's a `User`?__ Yep, in `frame` everyone is a "user"––even Admins, and Accounts (or whatever classes of Admin that you define: AdminGroups). Why? Every user regardless of their privilege level will need to login, and recover their password, and a plethora of shared login logic.
 
-![Kinds of users](http://imgur.com/mJrbqmi)
+![Kinds of users](http://i.imgur.com/mJrbqmi.png)
 
 Some things to note:
 1. The root user will be created when you first setup `frame`. This particular user has The Most Privileges. Sub-note: the root user will likely never have an Account role. It just has the Admin role––that's it...
