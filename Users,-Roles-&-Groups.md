@@ -18,10 +18,10 @@ __So everyone's a `User`?__ Yep, in `frame` everyone is a "user"––even Admin
 ![Kinds of users](http://i.imgur.com/mJrbqmi.png)
 
 Some things to note:
-1. The root user will be created when you first setup `frame`. This particular user has The Most Privileges. Sub-note: the root user will likely never have an Account role. It just has the Admin role––that's it...
-2. ...but anyone, like an employee of the company, can be granted Admin privileges. Think of your sales agent who needs certain metrics from the service, and needs some limited privileges to access that data. When you grant them privileges they'll have the roles: Admin and Account in their user object.
-3. This leaves the last role: Account. This is easy. Anyone who signs up has the Account role. Again, you should view this role as the "customer-y" type of role. This role has the least privileges.
-4. This graphic doesn't describe `frame`'s AdminGroups. Be patient. 
+- The root user will be created when you first setup `frame`. This particular user has The Most Privileges. Sub-note: the root user will likely never have an Account role. It just has the Admin role––that's it...
+-  ...but anyone, like an employee of the company, can be granted Admin privileges. Think of your sales agent who needs certain metrics from the service, and needs some limited privileges to access that data. When you grant them privileges they'll have the roles: Admin and Account in their user object.
+-  This leaves the last role: Account. This is easy. Anyone who signs up has the Account role. Again, you should view this role as the "customer-y" type of role. This role has the least privileges.
+- This graphic doesn't describe `frame`'s AdminGroups. Be patient. 
 
 __Can users have more than one role?__ Yep!
 
