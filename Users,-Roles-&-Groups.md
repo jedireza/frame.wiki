@@ -4,10 +4,10 @@ The goal of this page is to explain the connection between users, roles and grou
 
 The User model was designed to facilitate the login system no matter what kinda “roles” they may have in your system. The `User` model has some important fields to be aware of:
 
-- `User.roles` all the “roles” a user has. See [below](#roles)
+- `User.roles` all the “roles” a user has. See [below](#roles-accounts-admins--custom)
 - `User.isActive` gives your users the ability to “freeze” their account
 
-### <a name=“roles”></a>Roles (Accounts, Admins & _Custom_)
+### Roles (Accounts, Admins & _Custom_)
 
 There are certainly some ideas/projects that could be very successful and never use the Admin role in `frame`. You’re not required to make use of it. But generally speaking, once a system has users there arises the need to “categorize” them in some way: like those with the most privileges (root) and those with least privileges (Account).
 
@@ -29,7 +29,7 @@ __Can users have more than one role?__ Yep!
 
 The registration feature that comes with `frame` won’t work for our `Admin` role. As it shouldn’t. Each role should be unique enough that they deserve a unique creation flow. Remember that Admins can’t register. And that makes sense, we create other Admins in the backend.
 
-#### <a name="admin-groups"></a>Wait... AdminGroups?
+#### Wait... AdminGroups?
 
 Out-of-the-box `frame` has one AdminGroup: root.
 
