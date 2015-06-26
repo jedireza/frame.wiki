@@ -2,7 +2,7 @@ The goal of this page is to explain how the `Admin` and `AdminGroup` permission 
 
 #### AdminGroups
 
-Out-of-the-box `frame` just has one AdminGroup: root (note: root is an actual User assigned to the AdminGroup "Root").
+Out-of-the-box `frame` just has one AdminGroup: "Root." Root is the name of the AdminGroup that the User, root, is a member of. The best way to understand this is to `npm run setup`, then using a MongoDB GUI like [RoboMongo](http://robomongo.org/) to check out stuff.
 
 You will likely want to create other AdminGroups in addition to the all-powerful Root group, e.g., Sales, Dev_Ops, Customer_Support, etc.
 
