@@ -2,9 +2,9 @@ The goal of this page is to explain how the `Admin` and `AdminGroup` permission 
 
 #### AdminGroups
 
-Out-of-the-box `frame` just has one AdminGroup: root.
+Out-of-the-box `frame` just has one AdminGroup: root (note: root is an actual User assigned to the AdminGroup "Root").
 
-You will likely want to create different kinds of groups in addition to the all-powerful root AdminGroup, e.g., sales, dev-ops, customer-support, etc.
+You will likely want to create other AdminGroups in addition to the all-powerful Root group, e.g., Sales, Dev_Ops, Customer_Support, etc.
 
 ### Permissions for Admins and AdminGroups?
 
