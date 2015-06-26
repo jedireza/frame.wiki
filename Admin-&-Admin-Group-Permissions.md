@@ -6,15 +6,7 @@ Out-of-the-box `frame` just has one AdminGroup: "Root." Root is the name of the 
 
 You will likely want to create other AdminGroups in addition to the all-powerful Root group, e.g., Sales, Dev_Ops, Customer_Support, etc.
 
-### Permissions for Admins and AdminGroups?
-
-The permissions defined for an Admin is per User.
-
-Permissions defined for AdminGroups are for groups of Admins!
-
-You can bunch a group of Admins into an AdminGroup, and they'll receive all the permissions that you've defined for that AdminGroup. It's a way to blast Admins with permissions, by way of speaking.
-
-### Defining Permissions
+### How-To Define Permissions
 
 Both the `Admin` and the `AdminGroup` schemas have a field called `permissions`. These fields are just simple objects where the keys are the permission slug and the value is a boolean representing whether that permission is granted or not.
 
@@ -23,6 +15,16 @@ __Define an Admin's permissions at `/api/admins/:id/permissions` with a PUT requ
 __Define an AdminGroup's permissions at `/api/admin-groups/:id/permissions` with a PUT request.__
 
 `frame` doesn't come with any out-of-the-box permissions. You word the permissions however you want, and use them however you want in your business logic!
+
+### Why is permission definable for both Admin and AdminGroup?
+
+There will likely be cases where you'll need to grant one-off privileges to an individual User.
+
+The permissions defined for an Admin is per User.
+
+Permissions defined for AdminGroups are for groups of Admins!
+
+You can bunch a group of Admins into an AdminGroup, and they'll receive all the permissions that you've defined for that AdminGroup. It's a way to blast Admins with permissions, by way of speaking.
 
 ### For Example...
 
