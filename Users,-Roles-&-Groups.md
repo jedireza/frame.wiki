@@ -19,7 +19,7 @@ __"You have `Accounts`, and `Admin`. Why have the `User` superclass?__ No matter
 
 To recap: every user is a User, however, each User can hold certain roles (Admin, Account, Sales-Team, Community-Manager, _fillintheblank_).
 
-![Kinds of users](http://i.imgur.com/mJrbqmi.png)
+![Kinds of users](http://i.imgur.com/iqvVZ2I.png)
 
 Some things to note:
 - The root user will be created when you first setup `frame`. root has The Most Privileges, and will have have an Admin role.
