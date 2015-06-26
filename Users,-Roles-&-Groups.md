@@ -24,7 +24,7 @@ To recap: every user is a User, however, each User can hold certain roles (Admin
 Some things to note:
 - The root user will be created when you first setup `frame`. root has The Most Privileges, and will have have an Admin role.
 -  The employees of the company, like _employeeguy1_, will have an Admin role like root, but since you granted him these Admin privileges after he "signs up" on the platform, he'll have the Account role too (signing up in `frame` assigns that User an Account role automatically). It should be said that _employeeguy1_ should (probably) never be assigned to the AdminGroup "Root." That's nuts. Scope a shiny new AdminGroup (or create specific Admin permissions) with sane privileges, and assign as appropriate to _employeeguy1_. To read about how `frame` does permissions, go [here](https://github.com/jedireza/frame/wiki/Admin-&-Admin-Group-Permissions).
--  To round things out, @onecooluser never gets any other roles assigned to him... so he just has one role: Account. Again, view this role as the "customery" type of role in `frame`.
+-  To round things out, @onecooluser never gets any other roles assigned to him... so he just has one role: Account. Again, view this role as the customer-y type of role in `frame`.
 - This graphic doesn't describe `frame`'s AdminGroups at all. See this [wiki](https://github.com/jedireza/frame/wiki/Admin-&-Admin-Group-Permissions) article for information.
 
 #### Thinking About Registration
