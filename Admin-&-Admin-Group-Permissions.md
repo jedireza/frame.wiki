@@ -32,9 +32,9 @@ If you were building a Twitter-esque service, and you needed to define permissio
     }
 }
 ```
-Really generic permissions, that would be ridiculous if the sales people couldn't access, but also not permissions you want to give to every Admin at Twidder.
+Really generic permissions that would be ridiculous if the sales people couldn't access, but also not permissions you want to give to every Admin at Twidder.
 
-If you need fine-grained permission control, define it for an Admin. Here's an hypothetical example of Twitter's SVP of Sales, Jordan Smith's, permissions (not real person):
+But if you need fine-grained permission control, define it for an Admin. Here's an hypothetical example of Twitter's SVP of Sales, Jordan Smith's, permissions (not real person):
 
 ```js
 {
