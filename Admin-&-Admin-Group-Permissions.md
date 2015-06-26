@@ -1,6 +1,6 @@
 The goal of this page is to explain how the `Admin` and `AdminGroup` permission features work.
 
-#### Wait... AdminGroups?
+#### AdminGroups
 
 Out-of-the-box `frame` just has one AdminGroup: root.
 
