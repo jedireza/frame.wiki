@@ -1,5 +1,11 @@
 The goal of this page is to explain how the `Admin` and `AdminGroup` permission features work.
 
+#### Wait... AdminGroups?
+
+Out-of-the-box `frame` just has one AdminGroup: root.
+
+You will likely want to create different kinds of groups in addition to the all-powerful root AdminGroup, e.g., sales, dev-ops, customer-support, etc.
+
 ### Permissions for Admins and AdminGroups?
 
 The permissions defined for an Admin is per User.
@@ -90,6 +96,10 @@ else {
     // no, you can't view rolodex
 }
 ```
+
+### Can I apply this AdminGroup concept to Accounts... like AccountGroups or something
+
+Sure. Your project might benefit by extending Accounts with an AccountGroup model. For example, if I built a message board or wiki and I wanted some Accounts to moderate other Accounts or change site content... groups would be the perfect solution. It would be a huge overkill to create a new role (and schema) for a Moderator, which is like an Account in every way, only differing by a permission.
 
 ### Related Reading
 
