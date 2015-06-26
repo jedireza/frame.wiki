@@ -2,9 +2,9 @@ The goal of this page is to explain the connection between users, roles and grou
 
 ### Users
 
-The User model was designed to facilitate the login system no matter what kinda “roles” they may have in your system. The `User` model has some important fields to be aware of:
+The User model was designed to facilitate the login system no matter what kinda “roles” they may have in your system. The `User` model has some interesting fields to be familiar with:
 
-- `User.roles` all the “roles” a user has. See [below](#roles-accounts-admins--custom)
+- `User.roles` all the “roles” a user has. For more [information](#roles-accounts-admins--custom)
 - `User.isActive` gives your users the ability to “freeze” their account
 
 ### Roles (Accounts, Admins & _Custom_)
@@ -23,7 +23,7 @@ To recap: every user is a User, however, each User can hold certain roles (Admin
 
 Some things to note:
 - The root user will be created when you first setup `frame`. root has The Most Privileges, and will have have an Admin role.
--  The employees of the company, like _employeeguy1_, will have an Admin role like root, but since you granted him these Admin privileges after he "signs up" on the platform, he'll have the Account role too (signing up in `frame` assigns that User an Account role automatically). It should be said that _employeeguy1_ doesn't have all of the privileges that root has. That's nuts. Define a shiny new Admin role with sane privileges, and assign him that Admin role instead. To read about how `frame` does permissions, go [here](https://github.com/jedireza/frame/wiki/Admin-&-Admin-Group-Permissions).
+-  The employees of the company, like _employeeguy1_, will have an Admin role like root, but since you granted him these Admin privileges after he "signs up" on the platform, he'll have the Account role too (signing up in `frame` assigns that User an Account role automatically). It should be said that _employeeguy1_ should (probably) never be assigned to the AdminGroup "Root." That's nuts. Scope a shiny new AdminGroup (or create specific Admin permissions) with sane privileges, and assign that _employeeguy1_ Admin role instead. To read about how `frame` does permissions, go [here](https://github.com/jedireza/frame/wiki/Admin-&-Admin-Group-Permissions).
 -  To round things out, @onecooluser never gets any other roles assigned to him... so he just has one role: Account. Again, view this role as the "customery" type of role in `frame`.
 - This graphic doesn't describe `frame`'s AdminGroups at all. See this [wiki](https://github.com/jedireza/frame/wiki/Admin-&-Admin-Group-Permissions) article for information.
 
