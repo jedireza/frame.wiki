@@ -11,7 +11,9 @@ The User model was designed to facilitate the login system no matter what kinda 
 
 There are certainly some ideas/projects that could be very successful and never use the Admin role in `frame`. You’re not required to make use of it. But generally speaking, once a system has users there arises the need to “categorize” them in some way: like those with the most privileges (root) and those with least privileges (Account).
 
-There are some important differences between what Account and Admin roles were designed for. Think of Accounts as the “customers” of a system and think of Admins as the “owners” and/or “employees”. Take a support ticket feature for example (like ZenDesk, or GetSatisfaction). Accounts create the tickets, while Admins view all “open” tickets, and reply to the customer directly.
+There are some important differences between what Account and Admin roles were designed for. Think of Accounts as the “customers” of a system and think of Admins as the “owners” and/or “employees”.
+
+If Twitter were to use `frame`, every Joe and Jane that uses twitter would only have an Account role. While the CEO, Jack Dorsey, would have an Admin role (Account too since we know uses Twitter himself @jack).
 
 __So everyone's a `User`?__ Yep, in `frame` everyone is a "user"––even Admins, and Accounts (or whatever classes of Admin that you define: AdminGroups). Why? Every user regardless of their privilege level will need to login, and recover their password, and a plethora of shared login logic.
 
