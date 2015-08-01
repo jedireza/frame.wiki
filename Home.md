@@ -1,4 +1,11 @@
+## The Basics
+
  - [[How to login]]
- - [[Running separate web and api servers]]
+ - [[Admin & Admin Group Permissions]]
+ - [[Users, Roles & Groups]]
+
+## Other Guides
+
  - [[bcrypt Installation Trouble]]
  - [[Issues using Gmail SMTP]]
+ - [[Running separate web and api servers]]
