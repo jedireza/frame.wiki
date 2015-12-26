@@ -29,7 +29,7 @@ _For more details on how basic authentication works see [this wikipedia page](ht
 
 Using Postman, I choose the "Basic Auth" tab and enter my `session._id` in the username field and the `session.key` in the password field, then click the `Refresh headers` button to save that header. Now future requests will use basic authentication.
 
-_For more details on how to use Postman to make requsts, see their docs on [sending requests](http://www.getpostman.com/docs/requests).
+_For more details on how to use Postman to make requsts, see their docs on [sending requests](http://www.getpostman.com/docs/requests)._
 
 [[images/how-to-login.png]]
 
