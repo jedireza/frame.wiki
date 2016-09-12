@@ -33,6 +33,6 @@ _For more details on how to use Postman to make requsts, see their docs on [send
 
 [[images/how-to-login.png]]
 
-### That's it
+## That's it
 
 We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
