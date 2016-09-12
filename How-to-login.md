@@ -33,6 +33,6 @@ _For more details on how to use Postman to make requsts, see their docs on [send
 
 [[images/how-to-login.png]]
 
-### Use the Force
+### That's it
 
-I hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
+We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
