@@ -25,6 +25,6 @@ There is another setting called "Access for less secure apps" which you can togg
  - Find the "Access for less secure apps"
  - Set to `Allowed` instead of `Blocked`.
 
-### Use the Force
+## That's it
 
-I hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
+We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
