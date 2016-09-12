@@ -8,6 +8,6 @@ If your web and api servers are hosted on different domains (or ports) you'll ne
 
 Get a little more insight and read [Walmart Mobile node.js Setup](https://gist.github.com/hueniverse/7686452).
 
-### Use the Force
+## That's it
 
-I hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
+We hope this was helpful. If you have questions or think this page should be expanded please contribute by opening an issue or updating this page.
