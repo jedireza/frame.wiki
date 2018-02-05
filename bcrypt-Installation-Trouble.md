@@ -1,58 +1,34 @@
-For some of us it's not always easy to install the `bcrypt` module.
+For some folks it's not always easy to install the `bcrypt` module.
 
-```bash
-$ npm install bcrypt --save
-```
-
-If you have issues installing this module, go see the dependencies over at [ncb000gt/node.bcrypt.js](https://github.com/ncb000gt/node.bcrypt.js/#dependencies). I suggest you try getting this working before using an alternative method. Who knows, it might just further enlighten you as a developer.
+If you have issues installing this module, go see the dependencies over at [node.bcrypt.js](https://github.com/kelektiv/node.bcrypt.js#dependencies).
 
 ### Alternatives
 
- - [shaneGirish/bcrypt-nodejs](https://github.com/shaneGirish/bcrypt-nodejs)
- - [dcodeIO/bcrypt.js](https://github.com/dcodeIO/bcrypt.js).
+You can look for alternatives:
 
-### Why So Serious?
+ - https://www.npmjs.com/search?q=bcrypt&page=1&ranking=popularity
 
-Some of the reasons we chose `bcrypt` are:
+### I don't care
 
- - it's repo has few open issues with over 200 closed
- - it's been updated relatively recently and seems to be more actively supported
- - the maintainers are trusted in the community
-
-I'm not a security expert, but `bcrypt-nodejs`'s docs say:
-
- > Native JS implementation of BCrypt for Node. Has the same functionality as node.bcrypt.js __expect for a few tiny differences__. Mainly, __it doesn't let you set the seed length__ for creating the random byte array.
-
-... and those tiny differences could mean a lot to someone who knows more than I do about security.
-
-### I Don't Care
-
-Ok cool. I just wanted you to know that stuff before blindly swapping the modules out. It's really easy to do anyways.
+I've heard some people have had good experiences with `bcryptjs` (no native module to compile).
 
 #### Step #1 - Update `/package.json`
 
 ```diff
--  "bcrypt": "~0.8.0"
-+  "bcryptjs": "~2.0.2"
+-  "bcrypt": "1.x.x"
++  "bcryptjs": "2.x.x"
 ```
-
-_One occurrence. Version numbers may be different._
 
 #### Step #2 - Update require statements
 
 ```diff
--  var bcrypt = require('bcrypt');
-+  var bcrypt = require('bcryptjs');
+-  const Bcrypt = require('bcrypt');
++  const Bcrypt = require('bcryptjs');
 ```
 
  - `server/api/login.js`
  - `server/models/session.js`
  - `server/models/user.js`
- - `test/server/api/login.js`
- - `test/server/models/session.js`
- - `test/server/models/user.js`
-
-See that wasn't so hard. And now you know all this great stuff about `bcrypt`. :metal:
 
 ## That's it
 
