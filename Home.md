@@ -8,4 +8,3 @@
 
  - [[bcrypt Installation Trouble]]
  - [[Issues using Gmail SMTP]]
- - [[Running separate web and api servers]]
